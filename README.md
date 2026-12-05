@@ -14,4 +14,4 @@ Then visit http://localhost:8000.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/jafersathikbwin) · [GitHub](https://github.com/jafersathikbwin) · jafersathikbwin@gmail.com
+[Email](mailto:jafersathikbwin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jafersathikbwin) · [GitHub](https://github.com/jafersathikbwin)
